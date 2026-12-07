@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+.tools
+.artifacts
+**/bin
+**/obj
+**/node_modules
+**/dist
